@@ -1,0 +1,1 @@
+# ConvNet outputs constant value after ~2 epochs
